@@ -1,8 +1,17 @@
 cff-version: 1.2.0
-message: "If you use this software, please cite it as below."
+title: "FADet: A Frequency-Adaptive Edge Perception Framework for Real-Time Traffic Object Detection in Vehicle IoT"
+message: "If you use this code, please cite our paper."
 authors:
-  - name: "MMDetection Contributors"
-title: "OpenMMLab Detection Toolbox and Benchmark"
-date-released: 2018-08-22
-url: "https://github.com/open-mmlab/mmdetection"
-license: Apache-2.0
+  - family-names: Chen
+    given-names: Yi
+  - family-names: Wang
+    given-names: Junfan
+  - family-names: Li
+    given-names: Qi
+  - family-names: Yan
+    given-names: Yunfeng
+  - family-names: Qi
+    given-names: Donglian
+doi: TODO
+year: TODO
+journal: TODO
